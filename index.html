@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose your workspace | Air Mechanic</title>
+    <link rel="icon" type="image/png" href="assets/air-mechanic-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="index.html" aria-label="Air Mechanic home">
+            <img class="brand-logo" src="assets/air-mechanic-logo.png" alt="Air Mechanic logo">
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+            <!-- <a href="index.html" aria-current="page">Choose workspace</a> -->
+        </nav>
+        <span class="status-pill">Maintenance portal</span>
+    </header>
+
+    <main class="portal-shell">
+        <header class="portal-heading">
+            <p class="eyebrow">Welcome to Air Mechanic</p>
+            <h1>Choose your workspace</h1>
+            <p>Select how you want to continue.</p>
+        </header>
+        <section class="portal-grid" aria-label="Workspaces">
+            <article class="portal-card portal-user">
+                <span class="portal-icon" aria-hidden="true">U</span>
+                <span class="eyebrow">For aircraft owners and customers</span>
+                <h2>User</h2>
+                <p>Sign in to your account or create a user account to request and follow services.</p>
+                <div class="portal-actions">
+                    <a class="primary-button" href="user-access.html?mode=signin">Sign in</a>
+                    <a class="secondary-button" href="user-access.html?mode=signup">Sign up</a>
+                </div>
+            </article>
+            <article class="portal-card portal-partner">
+                <span class="portal-icon" aria-hidden="true">P</span>
+                <span class="eyebrow">For mechanics and service teams</span>
+                <h2>Mechanic</h2>
+                <p>Sign in as a mechanic or create a partner account to manage service work.</p>
+                <div class="portal-actions">
+                    <a class="primary-button" href="partner-access.html?mode=signin">Sign in</a>
+                    <a class="secondary-button" href="partner-access.html?mode=signup">Sign up</a>
+                </div>
+            </article>
+            <a class="portal-card portal-owner" href="owner.html">
+                <span class="portal-icon" aria-hidden="true">O</span>
+                <span class="eyebrow">For Air Mechanic owners</span>
+                <h2>Owner</h2>
+                <p>Review operations at a glance, including fleet metrics and recent service records.</p>
+                <span class="card-link">Enter Owner workspace &rarr;</span>
+            </a>
+        </section>
+        <p class="portal-note">User accounts, mechanic partner approval, appointments, and operations are connected to the Air Mechanic service.</p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand"><strong>Air Mechanic</strong><p>Reliable aircraft maintenance, from booking to completion.</p></div>
+            <div><h2>Contact</h2><p><a href="mailto:support@airmechanic.example">support@airmechanic.example</a></p><p><a href="tel:+18005550199">+1 (800) 555-0199</a></p></div>
+            <div><h2>Service hours</h2><p>Monday–Friday, 8:00 AM–6:00 PM</p><p>Emergency support available 24/7</p></div>
+        </div>
+        <p class="copyright">&copy; 2026 Air Mechanic. All rights reserved.</p>
+    </footer>
+</body>
+</html>

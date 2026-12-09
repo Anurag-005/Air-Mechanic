@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule Service | Air Mechanic</title>
+    <link rel="icon" type="image/png" href="assets/air-mechanic-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="user.html" aria-label="User workspace home">
+            <img class="brand-logo" src="assets/air-mechanic-logo.png" alt="Air Mechanic logo">
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="user.html">User home</a>
+            <a href="appointment.html">Appointment</a>
+            <a href="track-mechanic.html">Track mechanic</a>
+        </nav>
+        <a class="header-cta" href="schedule-service.html" aria-current="page">Schedule service</a>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="aside-header">
+                <div class="brand-mark">AM</div>
+                <div><h2>Air Mechanic</h2><span>Operations Suite</span></div>
+            </div>
+            <nav class="aside-body" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Switch workspace</a></li>
+                    <li><a href="user.html">User home</a></li>
+                    <li><a href="appointment.html">Appointment</a></li>
+                    <li><a href="track-mechanic.html">Track mechanic</a></li>
+                    <li><a href="schedule-service.html" class="active" aria-current="page">Schedule service</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div><p class="eyebrow">New service request</p><h2>Schedule aircraft service</h2></div>
+                <div class="status-pill"><span class="dot"></span> Request a preferred date</div>
+            </header>
+            <section class="main-body">
+                <article class="action-panel">
+                    <p class="eyebrow">Tell us what you need</p>
+                    <h3>Request an appointment</h3>
+                    <p class="section-description">Our team will review your request and follow up to confirm the appointment.</p>
+                    <form id="appointmentForm">
+                        <div class="form-grid">
+                            <label>Your name<input name="name" autocomplete="name" required></label>
+                            <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+                            <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+                            <label>Aircraft registration<input name="aircraft" placeholder="e.g. N123AM" required></label>
+                            <label>
+                                Service required
+                                <select name="serviceType" required>
+                                    <option value="">Select a service</option>
+                                    <option>Scheduled inspection</option>
+                                    <option>Engine maintenance</option>
+                                    <option>Avionics service</option>
+                                    <option>Repair / diagnostics</option>
+                                    <option>Other</option>
+                                </select>
+                            </label>
+                            <label>Preferred date<input name="preferredDate" type="date" required></label>
+                        </div>
+                        <label>Additional details<textarea name="notes" rows="3" placeholder="Describe any symptoms or special requirements"></textarea></label>
+                        <button class="primary-button" type="submit">Request appointment</button>
+                        <p class="form-message" id="appointmentMessage" role="status" aria-live="polite"></p>
+                    </form>
+                </article>
+            </section>
+        </main>
+
+        <aside class="right-panel">
+            <div class="right-header"><h2>Before you submit</h2></div>
+            <div class="right-body">
+                <div class="info-box"><span class="label">Aircraft details</span><strong>Have your registration ready</strong></div>
+                <div class="info-box warning"><span class="label">After requesting</span><strong>Save your tracking code</strong></div>
+                <a class="secondary-button" href="appointment.html">Appointment help</a>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand"><strong>Air Mechanic</strong><p>Reliable aircraft maintenance, from booking to completion.</p></div>
+            <div><h2>Contact</h2><p><a href="mailto:support@airmechanic.example">support@airmechanic.example</a></p><p><a href="tel:+18005550199">+1 (800) 555-0199</a></p></div>
+            <div><h2>Service hours</h2><p>Monday–Friday, 8:00 AM–6:00 PM</p><p>Emergency support available 24/7</p></div>
+        </div>
+        <p class="copyright">&copy; 2026 Air Mechanic. All rights reserved.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

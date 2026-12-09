@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Mechanic | Air Mechanic</title>
+    <link rel="icon" type="image/png" href="assets/air-mechanic-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="user.html" aria-label="User workspace home">
+            <img class="brand-logo" src="assets/air-mechanic-logo.png" alt="Air Mechanic logo">
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="user.html">User home</a>
+            <a href="appointment.html">Appointment</a>
+            <a href="track-mechanic.html" aria-current="page">Track mechanic</a>
+        </nav>
+        <a class="header-cta" href="schedule-service.html">Schedule service</a>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="aside-header">
+                <div class="brand-mark">AM</div>
+                <div><h2>Air Mechanic</h2><span>Operations Suite</span></div>
+            </div>
+            <nav class="aside-body" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Switch workspace</a></li>
+                    <li><a href="user.html">User home</a></li>
+                    <li><a href="appointment.html">Appointment</a></li>
+                    <li><a href="track-mechanic.html" class="active" aria-current="page">Track mechanic</a></li>
+                    <li><a href="schedule-service.html">Schedule service</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div><p class="eyebrow">Service updates</p><h2>Track your mechanic</h2></div>
+                <div class="status-pill"><span class="dot"></span> Live status lookup</div>
+            </header>
+            <section class="main-body">
+                <article class="action-panel tracking-panel">
+                    <p class="eyebrow">Appointment tracking</p>
+                    <h3>Check your service status</h3>
+                    <p class="section-description">Enter the tracking code provided when you submitted your appointment request.</p>
+                    <form id="trackingForm">
+                        <label>
+                            Appointment tracking code
+                            <input name="trackingCode" autocomplete="off" placeholder="e.g. AM-4F8A2B" required>
+                        </label>
+                        <button class="secondary-button" type="submit">Check status</button>
+                        <p class="form-message" id="trackingMessage" role="status" aria-live="polite"></p>
+                    </form>
+                    <div class="tracking-result" id="trackingResult" hidden aria-live="polite"></div>
+                </article>
+                <article class="feature-panel user-feature">
+                    <div class="feature-head"><span class="feature-icon">i</span><h3>Where can I find my code?</h3></div>
+                    <p>Your tracking code appears in the confirmation message after you request an appointment. If you have not booked yet, schedule a service to receive one.</p>
+                    <a class="text-link" href="schedule-service.html">Schedule a service &rarr;</a>
+                </article>
+            </section>
+        </main>
+
+        <aside class="right-panel">
+            <div class="right-header"><h2>Tracking help</h2></div>
+            <div class="right-body">
+                <div class="info-box"><span class="label">Step 1</span><strong>Enter your exact tracking code</strong></div>
+                <div class="info-box warning"><span class="label">No code yet?</span><strong>Submit an appointment request first</strong></div>
+                <a class="secondary-button" href="appointment.html">Appointment help</a>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand"><strong>Air Mechanic</strong><p>Reliable aircraft maintenance, from booking to completion.</p></div>
+            <div><h2>Contact</h2><p><a href="mailto:support@airmechanic.example">support@airmechanic.example</a></p><p><a href="tel:+18005550199">+1 (800) 555-0199</a></p></div>
+            <div><h2>Service hours</h2><p>Monday–Friday, 8:00 AM–6:00 PM</p><p>Emergency support available 24/7</p></div>
+        </div>
+        <p class="copyright">&copy; 2026 Air Mechanic. All rights reserved.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

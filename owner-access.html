@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Sign In | Air Mechanic</title>
+    <link rel="icon" type="image/png" href="assets/air-mechanic-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="index.html" aria-label="Air Mechanic home">
+            <img class="brand-logo" src="assets/air-mechanic-logo.png" alt="Air Mechanic logo">
+        </a>
+        <span class="status-pill">Owner account</span>
+    </header>
+    <main class="access-shell">
+        <section class="access-card" aria-labelledby="accessTitle">
+            <p class="eyebrow">Restricted workspace</p>
+            <h1 id="accessTitle">Owner sign in</h1>
+            <p class="access-description">Use the administrator account configured for this installation.</p>
+            <form class="access-form" id="signinPanel" data-role="Owner">
+                <label>Email address<input name="email" type="email" autocomplete="username" required></label>
+                <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+                <button class="primary-button" type="submit">Sign in to owner workspace</button>
+            </form>
+            <p class="form-message" id="accessMessage" role="status" aria-live="polite"></p>
+            <p class="access-notice">Owner accounts are provisioned through server environment settings. Public registration is disabled.</p>
+        </section>
+        <a class="access-back" href="index.html">&larr; Back to workspace selection</a>
+    </main>
+    <script src="access.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Workspace | Air Mechanic</title>
+    <link rel="icon" type="image/png" href="assets/air-mechanic-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-required-role="User">
+    <header class="site-header">
+        <a class="site-brand" href="index.html" aria-label="Choose workspace">
+            <img class="brand-logo" src="assets/air-mechanic-logo.png" alt="Air Mechanic logo">
+        </a>
+        <nav class="site-nav" aria-label="User navigation">
+            <a href="user.html" aria-current="page">User home</a>
+            <a href="appointment.html">Appointments</a>
+            <a href="track-mechanic.html">Track mechanic</a>
+        </nav>
+        <button class="header-cta" id="logoutButton" type="button">Sign out</button>
+    </header>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="aside-header"><div class="brand-mark">U</div><div><h2>User</h2><span>Customer workspace</span></div></div>
+            <nav class="aside-body" aria-label="User workspace navigation">
+                <ul>
+                    <li><a href="index.html">Switch workspace</a></li>
+                    <li><a class="active" href="user.html" aria-current="page">User home</a></li>
+                    <li><a href="appointment.html">Appointments</a></li>
+                    <li><a href="track-mechanic.html">Track mechanic</a></li>
+                    <li><a href="schedule-service.html">Schedule service</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header class="main-header">
+                <div><p class="eyebrow">Customer workspace</p><h2>Your aircraft services</h2></div>
+                <div class="status-pill"><span class="dot"></span> Service support available</div>
+            </header>
+            <section class="main-body">
+                <p class="section-description" id="userWelcome">Loading your account…</p>
+                <section class="page-actions" aria-label="User services">
+                    <a class="page-action-card" href="appointment.html">
+                        <span class="eyebrow">Your maintenance</span><h3>Appointments</h3>
+                        <p>Learn what happens after you request aircraft maintenance.</p>
+                        <span class="card-link">View appointments &rarr;</span>
+                    </a>
+                    <a class="page-action-card" href="track-mechanic.html">
+                        <span class="eyebrow">Service updates</span><h3>Track mechanic</h3>
+                        <p>Use your tracking code to check an appointment's status.</p>
+                        <span class="card-link">Track a service &rarr;</span>
+                    </a>
+                    <a class="page-action-card" href="schedule-service.html">
+                        <span class="eyebrow">Get started</span><h3>Schedule service</h3>
+                        <p>Tell our team what your aircraft needs and request a date.</p>
+                        <span class="card-link">Request service &rarr;</span>
+                    </a>
+                </section>
+                <article class="feature-panel user-feature">
+                    <div class="feature-head"><span class="feature-icon">U</span><h3>User services</h3></div>
+                    <ul>
+                        <li>Book aircraft maintenance requests online</li>
+                        <li>Track repair progress with your appointment code</li>
+                        <li>Receive a tracking code after a successful request</li>
+                        <li>Contact Air Mechanic for appointment assistance</li>
+                    </ul>
+                </article>
+            </section>
+        </main>
+        <aside class="right-panel">
+            <div class="right-header"><h2>Quick Help</h2></div>
+            <div class="right-body">
+                <div class="info-box"><span class="label">New service?</span><strong>Request an appointment online</strong></div>
+                <div class="info-box warning"><span class="label">Already booked?</span><strong>Keep your tracking code handy</strong></div>
+                <a class="secondary-button" href="appointment.html">Appointment help</a>
+            </div>
+        </aside>
+    </div>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand"><strong>Air Mechanic</strong><p>Reliable aircraft maintenance, from booking to completion.</p></div>
+            <div><h2>Contact</h2><p><a href="mailto:support@airmechanic.example">support@airmechanic.example</a></p><p><a href="tel:+18005550199">+1 (800) 555-0199</a></p></div>
+            <div><h2>Service hours</h2><p>Monday–Friday, 8:00 AM–6:00 PM</p><p>Emergency support available 24/7</p></div>
+        </div>
+        <p class="copyright">&copy; 2026 Air Mechanic. All rights reserved.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

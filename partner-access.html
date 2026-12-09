@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mechanic Partner Access | Air Mechanic</title>
+    <link rel="icon" type="image/png" href="assets/air-mechanic-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="index.html" aria-label="Air Mechanic home">
+            <img class="brand-logo" src="assets/air-mechanic-logo.png" alt="Air Mechanic logo">
+        </a>
+        <span class="status-pill">Mechanic partner account</span>
+        <a class="header-cta" href="user-access.html">User account</a>
+    </header>
+    <main class="access-shell">
+        <section class="access-card" aria-labelledby="accessTitle">
+            <p class="eyebrow">Mechanic partner workspace</p>
+            <h1 id="accessTitle">Welcome, Mechanic Partner</h1>
+            <p class="access-description">Sign in to manage partner work or register as a mechanic partner.</p>
+            <div class="access-tabs" role="tablist" aria-label="Mechanic partner account options">
+                <button class="access-tab" id="signinTab" type="button" role="tab" aria-selected="true" aria-controls="signinPanel">Sign in</button>
+                <button class="access-tab" id="signupTab" type="button" role="tab" aria-selected="false" aria-controls="signupPanel">Sign up</button>
+            </div>
+            <form class="access-form" id="signinPanel" role="tabpanel" aria-labelledby="signinTab" data-role="Partner">
+                <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+                <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+                <button class="primary-button" type="submit">Sign in as partner</button>
+            </form>
+            <form class="access-form" id="signupPanel" role="tabpanel" aria-labelledby="signupTab" data-role="Partner" hidden>
+                <label>Full name<input name="name" type="text" autocomplete="name" maxlength="100" required></label>
+                <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+                <label>Phone number<input name="phone" type="tel" autocomplete="tel" maxlength="40" required></label>
+                <label>Create password<input name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+                <button class="primary-button" type="submit">Register as mechanic partner</button>
+            </form>
+            <p class="form-message" id="accessMessage" role="status" aria-live="polite"></p>
+            <p class="access-notice">Partner accounts require owner approval before they can sign in or view assigned jobs.</p>
+        </section>
+        <a class="access-back" href="index.html">&larr; Back to workspace selection</a>
+    </main>
+    <script src="access.js"></script>
+</body>
+</html>

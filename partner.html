@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partner Workspace | Air Mechanic</title>
+    <link rel="icon" type="image/png" href="assets/air-mechanic-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-required-role="Partner">
+    <header class="site-header">
+        <a class="site-brand" href="index.html" aria-label="Choose workspace">
+            <img class="brand-logo" src="assets/air-mechanic-logo.png" alt="Air Mechanic logo">
+        </a>
+        <nav class="site-nav" aria-label="Partner navigation">
+            <a href="partner.html" aria-current="page">Partner home</a>
+            <a href="#responsibilities">Partner services</a>
+        </nav>
+        <button class="header-cta" id="logoutButton" type="button">Sign out</button>
+    </header>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="aside-header"><div class="brand-mark">P</div><div><h2>Partner</h2><span>Mechanic workspace</span></div></div>
+            <nav class="aside-body" aria-label="Partner workspace navigation">
+                <ul>
+                    <li><a href="index.html">Switch workspace</a></li>
+                    <li><a class="active" href="partner.html" aria-current="page">Partner home</a></li>
+                    <li><a href="#responsibilities">Partner services</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header class="main-header">
+                <div><p class="eyebrow">Mechanic partner workspace</p><h2>Partner operations</h2></div>
+                <div class="status-pill"><span class="dot"></span> Workspace ready</div>
+            </header>
+            <section class="main-body">
+                <article class="action-panel">
+                    <p class="eyebrow">Partner tools</p>
+                    <h3>Coordinate safe, reliable aircraft maintenance</h3>
+                    <p class="section-description">Review service requests assigned to your account and update work progress.</p>
+                </article>
+                <section class="management-section">
+                    <div class="panel-header"><h3>Assigned service requests</h3></div>
+                    <div id="partnerAppointments" aria-live="polite"></div>
+                </section>
+                <section class="feature-grid" id="responsibilities" aria-label="Partner responsibilities">
+                    <article class="feature-panel partner-feature">
+                        <div class="feature-head"><span class="feature-icon">J</span><h3>Job cards and work orders</h3></div>
+                        <ul><li>Review assigned maintenance work</li><li>Coordinate work orders with the maintenance team</li><li>Prioritize urgent inspections and safety compliance</li></ul>
+                    </article>
+                    <article class="feature-panel user-feature">
+                        <div class="feature-head"><span class="feature-icon">D</span><h3>Diagnostics and repair notes</h3></div>
+                        <ul><li>Record diagnostics and repair progress</li><li>Log parts used and service notes</li><li>Keep supervisors informed of work status</li></ul>
+                    </article>
+                </section>
+            </section>
+        </main>
+        <aside class="right-panel">
+            <div class="right-header"><h2>Partner access</h2></div>
+            <div class="right-body">
+                <div class="info-box"><span class="label">Signed in as</span><strong id="partnerSessionName">Loading…</strong></div>
+                <div class="info-box warning"><span class="label">Assignments</span><strong id="partnerAssignmentCount">Loading…</strong></div>
+                <a class="secondary-button" href="schedule-service.html">View customer service page</a>
+            </div>
+        </aside>
+    </div>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand"><strong>Air Mechanic</strong><p>Reliable aircraft maintenance, from booking to completion.</p></div>
+            <div><h2>Contact</h2><p><a href="mailto:support@airmechanic.example">support@airmechanic.example</a></p><p><a href="tel:+18005550199">+1 (800) 555-0199</a></p></div>
+            <div><h2>Service hours</h2><p>Monday–Friday, 8:00 AM–6:00 PM</p><p>Emergency support available 24/7</p></div>
+        </div>
+        <p class="copyright">&copy; 2026 Air Mechanic. All rights reserved.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

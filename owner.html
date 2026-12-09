@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Workspace | Air Mechanic</title>
+    <link rel="icon" type="image/png" href="assets/air-mechanic-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-required-role="Owner">
+    <header class="site-header">
+        <a class="site-brand" href="index.html" aria-label="Choose workspace">
+            <img class="brand-logo" src="assets/air-mechanic-logo.png" alt="Air Mechanic logo">
+        </a>
+        <nav class="site-nav" aria-label="Owner navigation">
+            <a href="owner.html" aria-current="page">Overview</a>
+            <a href="#service-records">Service records</a>
+        </nav>
+        <button class="header-cta" id="logoutButton" type="button">Sign out</button>
+    </header>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="aside-header"><div class="brand-mark">O</div><div><h2>Owner</h2><span>Management workspace</span></div></div>
+            <nav class="aside-body" aria-label="Owner workspace navigation">
+                <ul>
+                    <li><a href="index.html">Switch workspace</a></li>
+                    <li><a class="active" href="owner.html" aria-current="page">Operations overview</a></li>
+                    <li><a href="#service-records">Service records</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header class="main-header">
+                <div><p class="eyebrow">Owner workspace</p><h2>Aircraft operations overview</h2></div>
+                <div class="status-pill"><span class="dot"></span> System Ready</div>
+            </header>
+            <section class="main-body">
+                <div class="stats-grid">
+                    <article class="stat-card primary"><span class="label">Active aircraft</span><strong data-dashboard="activeAircraft">—</strong><small>Fleet operations</small></article>
+                    <article class="stat-card"><span class="label">Open service requests</span><strong data-dashboard="maintenanceAlerts">—</strong><small>Requests awaiting completion</small></article>
+                    <article class="stat-card"><span class="label">On-time rate</span><strong data-dashboard="onTimeRate">—</strong><small>Service performance</small></article>
+                </div>
+                <section class="feature-grid" aria-label="Owner overview">
+                    <article class="feature-panel user-feature">
+                        <div class="feature-head"><span class="feature-icon">F</span><h3>Fleet operations</h3></div>
+                        <ul><li>Monitor active aircraft and maintenance alerts</li><li>Review service completion and punctuality</li><li>Follow up on urgent inspection windows</li></ul>
+                    </article>
+                    <article class="feature-panel partner-feature">
+                        <div class="feature-head"><span class="feature-icon">T</span><h3>Team coordination</h3></div>
+                        <ul><li>Coordinate mechanics and maintenance teams</li><li>Review work orders and service updates</li><li>Keep safety compliance priorities visible</li></ul>
+                    </article>
+                </section>
+                <section id="service-records">
+                    <div class="panel-header"><h3>Registered accounts</h3></div>
+                    <table id="dataTable">
+                        <thead><tr><th>Id</th><th>Name</th><th>Email</th><th>Phone</th></tr></thead>
+                        <tbody></tbody>
+                    </table>
+                </section>
+                <section class="management-section">
+                    <div class="panel-header"><h3>Partner applications</h3></div>
+                    <div id="partnerApplications" aria-live="polite"></div>
+                </section>
+                <section class="management-section">
+                    <div class="panel-header"><h3>Service requests</h3></div>
+                    <div id="ownerAppointments" aria-live="polite"></div>
+                </section>
+            </section>
+        </main>
+        <aside class="right-panel">
+            <div class="right-header"><h2>Quick Status</h2></div>
+            <div class="right-body">
+                <div class="info-box"><span class="label">Hangar status</span><strong id="systemStatus">Loading…</strong></div>
+                <div class="info-box warning"><span class="label">Inspection window</span><strong id="inspectionWindow">Loading…</strong></div>
+                <div class="status-card"><span class="dot"></span><strong id="ownerSessionName">Owner workspace</strong></div>
+            </div>
+        </aside>
+    </div>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand"><strong>Air Mechanic</strong><p>Reliable aircraft maintenance, from booking to completion.</p></div>
+            <div><h2>Contact</h2><p><a href="mailto:support@airmechanic.example">support@airmechanic.example</a></p><p><a href="tel:+18005550199">+1 (800) 555-0199</a></p></div>
+            <div><h2>Service hours</h2><p>Monday–Friday, 8:00 AM–6:00 PM</p><p>Emergency support available 24/7</p></div>
+        </div>
+        <p class="copyright">&copy; 2026 Air Mechanic. All rights reserved.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
